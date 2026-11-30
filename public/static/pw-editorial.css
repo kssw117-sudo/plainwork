@@ -6,3 +6,10 @@
 .marquee .marquee-track>span{display:inline-flex;align-items:center;gap:12px;flex:0 0 auto;border:1px solid #000;border-radius:0;padding:6px 16px;margin:0;line-height:1.2}
 .marquee .marquee-track>span i{margin:0}
 @media(prefers-reduced-motion:reduce){.marquee .marquee-track{animation:none}}
+
+/* V3 — cream canvas, individual black outlines only. */
+body .marquee{background:#F5F4EE!important;background-image:none!important;color:#D97757!important;border:0!important;box-shadow:none!important;padding:14px 0!important}
+body .marquee::before,body .marquee::after{background:transparent!important;box-shadow:none!important}
+body .marquee .marquee-track{background:transparent!important;background-image:none!important;color:#D97757!important;gap:12px!important}
+body .marquee .marquee-track>span{background:#F5F4EE!important;background-image:none!important;color:#D97757!important;border:1px solid #000!important;border-radius:0!important;box-shadow:none!important}
+body .marquee .marquee-track>span i{background:transparent!important;color:#D97757!important}
