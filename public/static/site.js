@@ -107,3 +107,13 @@
   }
   organize(portfolio,'work');organize(shop,'shop');
 })();
+
+/* Seasonal configuration is loaded independently; failure leaves the normal site intact. */
+(function () {
+  var src=document.currentScript && document.currentScript.src;
+  if(!src)return;
+  var base=new URL('.',src), config=document.createElement('script');
+  config.src=new URL('seasonal-config.js',base).href;
+  config.onload=function(){if(!window.PLAINWORK_SEASONAL||window.PLAINWORK_SEASONAL.christmas!==true)return;var script=document.createElement('script');script.src=new URL('seasonal.js',base).href;document.head.appendChild(script);};
+  document.head.appendChild(config);
+})();
